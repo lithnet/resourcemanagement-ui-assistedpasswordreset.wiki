@@ -1,6 +1,7 @@
 In order for this module to work, the operators credentials must be provided to the Active Directory in order to perform the password reset operation.
 
 This can work in one of two ways
+
 1. If Kerberos delegation is correctly configured, the FIM portal can pass the user's Kerberos ticket to the domain controller. This results in a single-sign on experience.
 2. Otherwise, the user must authenticate directly to the domain controller using explicitly provided credentials.
 
@@ -45,8 +46,11 @@ write-host "msDS-AllowedToDelegateTo"  $spnsToAdd
 <sup>(from [server fault](http://serverfault.com/questions/715852/is-there-an-easy-way-to-set-up-active-directory-constrained-delegation-for-all-d/716109))</sup>
 
 This script will
+
 1. Enumerate all domain controllers in the domain
 2. Create a constrained delegation entry for the IIS App pool account allowing delegation of credentials to LDAP/domaincontroller
 
-![](https://github.com/lithnet/resourcemanagement-ui-assistedpasswordreset/wiki/images/delegation.png)
+When correctly configured, the `delegation` tab of the service account should appear similar to what is shown below.
+![](https://github.com/lithnet/resourcemanagement-ui-assistedpasswordreset/wiki/images/delegation.PNG)
 
+Please note, that if new domain controllers are added to the domain at a later date, the script will need to be re-run.
