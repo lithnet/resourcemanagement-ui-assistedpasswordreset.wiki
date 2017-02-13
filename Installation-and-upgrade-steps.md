@@ -22,7 +22,7 @@ Download the latest package from the [releases](https://github.com/lithnet/resou
 ### 3. Edit your user view and edit RCDCs and include the following new control
 
  ```xml
-<my:Control my:Name="PasswordResetLink" my:TypeName="UocHyperLink" my:Caption="Password reset" my:Description="">
+<my:Control my:Name="PasswordResetLink" my:TypeName="UocHyperLink" my:Caption="Password reset" my:Description="" my:RightsLevel="{Binding Source=rights, Path=ObjectSID}">
    <my:Properties>
       <my:Property my:Name="Text" my:Value="Perform a password reset on this user account"/>
       <my:Property my:Name="NavigateUrl" my:Value="~/_layouts/assisted-password-reset/Reset.aspx?id=%Attribute_ObjectID%"/>
