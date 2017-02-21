@@ -18,7 +18,9 @@ Then the following section can then be added in the body of the web.config file.
                               allowPasswordPromptFallback="true"
                               forcePasswordChangeAtNextLogon="false"
                               passwordChangeAtNextLogonSetAsDefault="true"
-                              allowedPasswordCharacters="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz0123456789@#()*&amp;$!"/>
+                              allowedPasswordCharacters="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz0123456789@#()*&amp;$!"
+                              unlockAccountSetAsDefault="true"
+                              showUnlockAccount="true"/>
 ```
 ## Parameter definition
 
@@ -56,3 +58,9 @@ This setting determines if the "Force user to change password on next logon" che
 This setting allow you to override the list of characters used to generate random passwords. If not specified, the value defaults to
 
 `ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz0123456789@#()*&$!`
+
+### showUnlockAccount
+This setting determines if the "Unlock account" check box is visible on the page. If not specified, check box is visible.
+
+### unlockAccountSetAsDefault
+This setting determines if the "Unlock account" check box is ticked by default. If not specified, check box is ticked by default.
