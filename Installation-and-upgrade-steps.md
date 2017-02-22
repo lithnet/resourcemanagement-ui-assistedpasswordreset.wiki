@@ -39,6 +39,9 @@ Download the latest package from the [releases](https://github.com/lithnet/resou
 ### 5. Customize the module (optional). 
 The [[Configuration file reference]] provides details on how you can modify settings such as the length of the generated password and the attributes that are displayed in the user interface.
 
+### 6. Assign appropriate permissions in Active Directory
+The module does not use MIM to perform the password reset, so the individual operators must have password reset rights in Active Directory for this module to work correctly.
+
 # Upgrading
 #### Using the SharePoint Management Shell
 ```
