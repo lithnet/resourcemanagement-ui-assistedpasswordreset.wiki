@@ -36,11 +36,14 @@ Download the latest package from the [releases](https://github.com/lithnet/resou
 
  ![](https://github.com/lithnet/resourcemanagement-ui-assistedpasswordreset/wiki/images/rcdc.png)
 
-### 5. Customize the module (optional). 
+### 5. Assign appropriate permissions in Active Directory
+Individual operators must have password reset and unlock account rights in Active Directory for this module to work correctly. Password reset operations are sent directly to the Active Directory. MIM itself does not participate in the password reset process. 
+
+### 6. Customize the module (optional). 
 The [[Configuration file reference]] provides details on how you can modify settings such as the length of the generated password and the attributes that are displayed in the user interface.
 
-### 6. Assign appropriate permissions in Active Directory
-The module does not use MIM to perform the password reset, so the individual operators must have password reset rights in Active Directory for this module to work correctly.
+### 7. Configure Kerberos single-sign on (optional)
+If you have Kerberos correctly configured in your MIM portal environment, you can avoid the operator getting a credential prompt by [[configuring Kerberos delegation|Configure Kerberos delegation]]. 
 
 # Upgrading
 #### Using the SharePoint Management Shell
