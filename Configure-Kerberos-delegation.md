@@ -9,6 +9,10 @@ Option 2 results in a credential prompt when the user tries to reset a password.
 
 If you want to ensure that user's don't receive a password prompt you must correctly configure Kerberos for the MIM portal. Getting Kerberos working for the MIM portal is beyond the scope of this guide (there are many detailed blog posts and TechNet articles out there). However, once you have it working, you can run the following script to perform the appropriate delegation.
 
+### ~~~ WARNING ~~~
+_Delegating to the Active Directory can be a security issue. Do not enable delegation unless you are understand the implications of doing so, and that you are sure that the directory and privileged users are protected against impersonation threats_
+
+#### Script
 ```powershell
 $userToDelegateTo = "idm-us-fim-iis" # <- Add your IIS app pool account for the SharePoint farm here
 $domain = Get-ADDomain
